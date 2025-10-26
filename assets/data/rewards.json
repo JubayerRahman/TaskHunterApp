@@ -1,0 +1,84 @@
+{
+  "categories": [
+    {
+      "value": "entertainment",
+      "label": "Entertainment",
+      "color": "#FF6B6B",
+      "icon": "film"
+    },
+    {
+      "value": "privileges",
+      "label": "Privileges",
+      "color": "#4ECDC4",
+      "icon": "desktop"
+    },
+    {
+      "value": "food",
+      "label": "Food & Treats",
+      "color": "#45B7D1",
+      "icon": "pizza"
+    },
+    {
+      "value": "toys",
+      "label": "Toys & Games",
+      "color": "#96CEB4",
+      "icon": "game-controller"
+    },
+    {
+      "value": "outdoor",
+      "label": "Outdoor Fun",
+      "color": "#FECA57",
+      "icon": "walk"
+    },
+    {
+      "value": "educational",
+      "label": "Educational",
+      "color": "#FF9FF3",
+      "icon": "school"
+    },
+    {
+      "value": "other",
+      "label": "Other",
+      "color": "#54A0FF",
+      "icon": "gift"
+    }
+  ],
+  "rewards": [
+    {
+      "id": 1,
+      "title": "Movie Night",
+      "description": "Choose any movie and snacks for family movie night",
+      "points": 100,
+      "category": "entertainment",
+      "isActive": true,
+      "createdAt": "2024-01-10"
+    },
+    {
+      "id": 2,
+      "title": "Extra 30min Screen Time",
+      "description": "Additional 30 minutes of video games or TV time",
+      "points": 50,
+      "category": "privileges",
+      "isActive": true,
+      "createdAt": "2024-01-08"
+    },
+    {
+      "id": 3,
+      "title": "Pizza Party",
+      "description": "Family pizza night with your choice of toppings",
+      "points": 150,
+      "category": "food",
+      "isActive": true,
+      "createdAt": "2024-01-05"
+    },
+    {
+      "id": 4,
+      "title": "Toy Store Trip",
+      "description": "$25 shopping spree at the toy store",
+      "points": 200,
+      "category": "toys",
+      "isActive": false,
+      "createdAt": "2024-01-01"
+    }
+  ]
+}

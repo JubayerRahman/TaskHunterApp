@@ -1,0 +1,44 @@
+{
+  "chores": [
+    {
+      "id": 1,
+      "title": "Clean Room",
+      "description": "Make bed, organize desk, and vacuum floor",
+      "points": 50,
+      "dueDate": "2024-01-15",
+      "status": "available",
+      "claimedBy": null,
+      "category": "cleaning"
+    },
+    {
+      "id": 2,
+      "title": "Homework",
+      "description": "Complete math assignment pages 45-48",
+      "points": 30,
+      "dueDate": "2024-01-14",
+      "status": "completed",
+      "claimedBy": "Emma",
+      "category": "school"
+    },
+    {
+      "id": 3,
+      "title": "Walk the Dog",
+      "description": "Take Max for a 30-minute walk in the park",
+      "points": 25,
+      "dueDate": "2024-01-13",
+      "status": "claimed",
+      "claimedBy": "Liam",
+      "category": "pets"
+    },
+    {
+      "id": 4,
+      "title": "Dishwashing",
+      "description": "Load and run dishwasher, put away clean dishes",
+      "points": 20,
+      "dueDate": "2024-01-12",
+      "status": "available",
+      "claimedBy": null,
+      "category": "kitchen"
+    }
+  ]
+}

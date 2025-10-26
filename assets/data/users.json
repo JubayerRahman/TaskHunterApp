@@ -1,0 +1,41 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Swapna",
+      "email": "sarah@family.com",
+      "role": "parent",
+      "familyId": "family_001",
+      "phone": "+1 (555) 123-4567",
+      "joinDate": "2023-05-15",
+      "avatar": "S"
+    },
+    {
+      "id": 3,
+      "name": "Ohee",
+      "email": "emma@family.com",
+      "role": "child",
+      "points": 450,
+      "parentId": 1,
+      "familyId": "family_001",
+      "avatar": "O"
+    },
+    {
+      "id": 4,
+      "name": "Oree",
+      "email": "liam@family.com",
+      "role": "child",
+      "points": 320,
+      "parentId": 1,
+      "familyId": "family_001",
+      "avatar": "O"
+    }
+  ],
+  "currentUserId": 1,
+  "family": {
+    "id": "family_001",
+    "name": "Islam Family",
+    "members": 5,
+    "createdAt": "2023-05-15"
+  }
+}
